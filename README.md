@@ -19,9 +19,9 @@ Today I learned how to install the help desk ticketing system, osTicket. This st
 - Windows 11 Pro</b> (25H2)
 
 <h2>List of Prerequisites</h2>
-- Created a VM with specifications to host the AD system in Microsoft Azure
-- Downloaded and extracted files from the osTicket files
-- Enabled information services
+• Created a VM with specifications to host the AD system in Microsoft Azure
+• Downloaded and extracted files from the osTicket files
+• Enabled information services
 - Installed both the PHP file and rewrite module
 - Installed MySQL & set up both the user credentials and C++redistributable 
 - Configured permissions and installed osTicket
